@@ -14,7 +14,7 @@
     <!-- Google Fonts (Estilo cultural) -->
     <link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=swap" rel="stylesheet">
     
-    <!-- CSS personalizado  -->
+    <!-- CSS personalizado -->
     <link rel="stylesheet" href="index.css">
 </head>
 <body class="text-white">
@@ -24,7 +24,7 @@
         <source src="viaje-espacial.mp4" type="video/mp4">
     </video>
 
-    <!-- HEADER con clases de Bootstrap (d-flex, justify-content-between, p-4) -->
+    <!-- HEADER con clases de Bootstrap -->
     <header class="d-flex flex-column flex-md-row justify-content-between align-items-center p-4 mb-4 bg-dark bg-opacity-75 border-bottom border-warning border-2 rounded">
         <div class="titulo-container text-center text-md-start">
             <h1 class="m-0">Mbejú Tradicional</h1>
@@ -39,11 +39,11 @@
         </div>
     </header>
 
-    <!-- CONTENEDOR PRINCIPAL CON GRILLA DE BOOTSTRAP (container + row) -->
+    <!-- CONTENEDOR PRINCIPAL CON GRILLA DE BOOTSTRAP -->
     <main class="container my-4">
         <div class="row g-4">
             
-            <!-- COLUMNA IZQUIERDA: SECTION (8 de 12 columnas en PC) -->
+            <!-- COLUMNA IZQUIERDA: SECTION -->
             <section class="col-lg-8">
                 <div class="contenido-receta p-4 rounded-4">
                     
@@ -66,7 +66,7 @@
                         <p class="mb-0"><strong>El mbejú (o mbeyú) es una especie de torta o pan plano frito originario de la gastronomía paraguaya. Su nombre proviene del guaraní y significa "torta aplastada". Es una herencia de la cocina mestiza cario-guaraní y española, muy popular también en el noreste de Argentina y el sur de Brasil. Se caracteriza por tener una textura crocante por fuera y muy tierna por dentro, con un intenso sabor a queso, ideal para el desayuno o la merienda junto a un mate o cocido quemado.</strong></p>
                     </div>
 
-                    <!-- Galería de 2 fotos usando row y col-md-6 de Bootstrap -->
+                    <!-- Galería de 2 fotos -->
                     <div class="row g-3">
                         <div class="col-md-6">
                             <div class="foto">
@@ -75,7 +75,7 @@
                         </div>
                         <div class="col-md-6">
                             <div class="foto">
-                                <img src="Mapa-mbeju.png" class="img-fluid" alt="¡El mbejú conquistando el planeta! 🌎🧀💜">
+                                <img src="Mapa-mbeju.png" class="img-fluid" alt="¡El mbejú conquistando el planeta!">
                             </div>
                         </div>
                     </div>
@@ -83,19 +83,19 @@
                 </div>
             </section>
 
-            <!-- COLUMNA DERECHA: ASIDE (4 de 12 columnas en PC) -->
+            <!-- COLUMNA DERECHA: ASIDE -->
             <aside class="col-lg-4">
                 <div class="barra-lateral p-4 rounded-4">
                     <h2>Videos y Recetas</h2>
                     
-                    <!-- Video de YouTube responsivo con ratio-16x9 de Bootstrap -->
+                    <!-- Video de YouTube -->
                     <div class="videos mb-3">
                         <div class="ratio ratio-16x9">
                             <iframe src="https://www.youtube.com/embed/nB6UJUjea5Q?si=dw8Bte-jkmdcUxr8" title="Receta Mbejú" allowfullscreen></iframe>
                         </div>
                     </div>
 
-                    <!-- Mapa responsivo con ratio-4x3 de Bootstrap -->
+                    <!-- Mapa -->
                     <div class="videos mb-3">
                         <div class="ratio ratio-4x3">
                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d210142.9764494015!2d-58.55787512187503!3d-34.61720719999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb2bb207d41f%3A0xf940a8015ef0ab0d!2zTWJlecO6IENhZsOp!5e0!3m2!1ses-419!2sar!4v1790853469568!5m2!1ses-419!2sar" loading="lazy"></iframe>
@@ -114,199 +114,70 @@
 
         </div>
     </main>
-    <section id="recetas-variedades" class="mt-5">
-    <article id="receta-clasico">
-        <h3>Receta: Mbejú Clásico</h3>
-        <p> Con el queso de campo clásico (semi-blando/tierno y sin agregados extra), tenés la combinación ideal para un mbejú bien tradicional, crocante por fuera y tierno por dentro.
 
-Consejos finales para que te salga impecable
+    <!-- SECCIÓN: 4 TARJETAS RESPONSIVAS -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Especialidades y Variedades</h2>
+        <div class="row g-4">
 
-• No amases. Solo frotá con la punta de los dedos hasta lograr grumos sueltos. Si amasás, el almidón se compacta y queda duro.
-• La prueba del puñado. Al apretar un poco de la mezcla en la mano, tiene que mantener la forma, pero al tocarla con un dedo se debe desarmar fácilmente. Si se desgrana sola antes de apretarla, agregale una cucharada más de leche.
-• Sartén bien caliente al empezar. Poné la sartén a calentar 2 minutos antes de tirar la mezcla; en cuanto cae, bajá el fuego a medio-bajo y presioná apenas los bordes con una cuchara para sellarlo.</p>
-    </article>
-
-    <article id="receta-queso">
-        <h3>Receta: Mbejú con Queso de Campo</h3>
-        <p>Al ser un queso semiduro con menor contenido de agua que el queso fresco, conviene hacer dos pequeños cambios en las proporciones para mantener la humedad ideal:
-• Cortado o rallado. En lugar de desgranarlo con la mano, cortalo en cubitos bien chicos (de unos 0,5 cm) o rallalo grueso para que se distribuya parejo y se funda sin apelmazar el almidón.
-• Más líquido. Vas a necesitar un poco más de leche (alrededor de 180 a 200 ml por cada 500 g de almidón) porque el queso de campo absorbe más humedad durante la cocción.
-• Control de sal. Como el queso de campo suele ser más sabroso y salado que el queso fresco, probá la mezcla antes de agregar toda la cucharadita de sal (con media cucharadita suele alcanzar).
-
-Proporciones ajustadas (rinde 4 a 5 unidades)
-
-• Almidón de mandioca. 500 g
-• Queso de campo. 300 g (rallado grueso o en cubos pequeños)
-• Manteca o grasa de cerdo. 80 g
-• Leche. 180 a 200 ml (incorporar de a poco hasta lograr el punto de "arena húmeda")
-• Sal. 1/2 cucharadita
-Tip de cocción: Como el queso de campo tiende a dorarse rápido y formar costra, cociná el mbejú a fuego medio-bajo para darle tiempo al almidón de cocinarse por dentro antes de que se tueste demasiado por fuera.</p>
-    </article>
-
-    <article id="receta-cocido">
-        <h3>Receta: Mbejú con Cocido</h3>
-        <p>Ingredientes:
-• Almidón de mandioca. 500 g.
-• Queso. 300 g de queso Paraguay (o queso cremoso/fresco combinado con un poco de queso semiduro rallado).
-• Materia grasa. 75 a 100 g de manteca o grasa de cerdo a temperatura ambiente.
-• Leche. 150 ml aproximadamente (se agrega de a poco según la humedad del queso).
-• Sal. 1 cucharadita.
-Preparación:
-1. Arenado. Mezclá en un bol el almidón, la sal y la manteca (o grasa) desmenuzando con los dedos hasta obtener una textura arenosa.
-2. Integrar el queso y la leche. Sumá el queso desgranado y agregá la leche de a chorritos. Mezclá suavemente con las manos hasta que, al apretar un puñado, se forme un bollo que se desarme con facilidad.
-3. Cocción. Calentá una sartén a fuego medio (no hace falta enmantecarla). Volcá una porción de la mezcla cubriendo la base y presioná apenas los bordes con una cuchara o espátula para que no se desarme, dejando el centro suelto.
-4. Dorar. Cociná de 2 a 3 minutos hasta que los bordes se doren y se desprenda solo; dalo vuelta con cuidado y cociná 2 o 3 minutos más del otro lado.
-
-Cómo preparar el Cocido
-
-Podés hacerlo en su versión clásica quemada o de forma rápida en olla:
-• Cocido quemado tradicional. Colocá 5 cucharadas de yerba mate y 5 cucharadas de azúcar en un recipiente resistente al calor. Apoyá encima una brasa o carbón bien encendido para caramelizar el azúcar y ahumar la yerba. Volcá esa mezcla en 1 litro de agua hirviendo, dejá hervir 2 minutos, retirá el carbón y colá antes de servir.
-• Cocido rápido en hornalla. Si no tenés brasas, caramelizá directamente el azúcar en una olla vacía a fuego bajo, agregá la yerba para tostarla unos segundos y volcá el agua hirviendo. Dejá reposar unos minutos, colá y servilo solo o con leche caliente.</p>
-    </article>
-
-    <article id="receta-espacial">
-        <h3>Receta: Edición Espacial</h3>
-        <p> no se jjsjs</p>
-    </article>
-</section>
-<!-- SECCIÓN: 4 TARJETAS RESPONSIVAS -->
-<section class="container my-5">
-    <h2 class="text-center mb-4">Especialidades y Variedades</h2>
-    <div class="row g-4">
-
-        <!-- Tarjeta 1 -->
-        <div class="col-12 col-md-6 col-lg-3">
-            <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
-                <div>
-                    <div class="img-tarjeta mb-3">
-                        <img src="mbeju-clasico.png" alt="Mbejú clásico">
+            <!-- Tarjeta 1 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
+                    <div>
+                        <div class="img-tarjeta mb-3">
+                            <img src="mbeju-clasico.png" alt="Mbejú clásico">
+                        </div>
+                        <h3>Mbejú Clásico</h3>
+                        <p>Crocante por fuera, tierno por dentro y bien quesudo.</p>
                     </div>
-                    <h3>Mbejú Clásico</h3>
-                    <p>Crocante por fuera, tierno por dentro y bien quesudo.</p>
+                    <a href="recetas.html#receta-clasico" class="btn-tarjeta mt-3">Ver receta</a>
                 </div>
-                <a href="#receta-clasico" class="btn-tarjeta mt-3">Ver receta</a>
             </div>
-        </div>
 
-        <!-- Tarjeta 2 -->
-        <div class="col-12 col-md-6 col-lg-3">
-            <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
-                <div>
-                    <div class="img-tarjeta mb-3">
-                        <img src="mbeju-queso-campo.png" alt="Mbejú con queso de campo">
+            <!-- Tarjeta 2 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
+                    <div>
+                        <div class="img-tarjeta mb-3">
+                            <img src="mbeju-queso-campo.png" alt="Mbejú con queso de campo">
+                        </div>
+                        <h3>Queso de Campo</h3>
+                        <p>Con ese sabor intenso que levanta cualquier merienda.</p>
                     </div>
-                    <h3>Queso de Campo</h3>
-                    <p>Con ese sabor intenso que levanta cualquier merienda.</p>
+                    <a href="recetas.html#receta-queso" class="btn-tarjeta mt-3">Ver receta</a>
                 </div>
-                <a href="#receta-queso" class="btn-tarjeta mt-3">Ver receta</a>
             </div>
-        </div>
 
-        <!-- Tarjeta 3 -->
-        <div class="col-12 col-md-6 col-lg-3">
-            <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
-                <div>
-                    <div class="img-tarjeta mb-3">
-                        <img src="mbeju-con-cocido.png" alt="Mbejú con cocido">
+            <!-- Tarjeta 3 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
+                    <div>
+                        <div class="img-tarjeta mb-3">
+                            <img src="mbeju-con-cocido.png" alt="Mbejú con cocido">
+                        </div>
+                        <h3>Con Cocido</h3>
+                        <p>El combo infalible de la tarde en casa o en el espacio.</p>
                     </div>
-                    <h3>Con Cocido</h3>
-                    <p>El combo infalible de la tarde en casa o en el espacio.</p>
+                    <a href="recetas.html#receta-cocido" class="btn-tarjeta mt-3">Ver receta</a>
                 </div>
-                <a href="#receta-cocido" class="btn-tarjeta mt-3">Ver receta</a>
             </div>
-        </div>
 
-        <!-- Tarjeta 4 -->
-        <div class="col-12 col-md-6 col-lg-3">
-            <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
-                <div>
-                    <div class="img-tarjeta mb-3">
-                        <img src="Planeta-Mbeju.png" alt="Mbejú Espacial/Galáctica">
+            <!-- Tarjeta 4 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="tarjeta-responsive h-100 d-flex flex-column justify-content-between p-3 rounded-4">
+                    <div>
+                        <div class="img-tarjeta mb-3">
+                            <img src="Planeta-Mbeju.png" alt="Mbejú Espacial/Galáctica">
+                        </div>
+                        <h3>Edición Espacial</h3>
+                        <p>Directo desde la galaxia guaraní hasta tu sartén.</p>
                     </div>
-                    <h3>Edición Espacial</h3>
-                    <p>Directo desde la galaxia guaraní hasta tu sartén.</p>
+                    <a href="recetas.html#receta-espacial" class="btn-tarjeta mt-3">Ver receta</a>
                 </div>
-                <a href="#receta-espacial" class="btn-tarjeta mt-3">Ver receta</a>
             </div>
+
         </div>
-
-    </div>
-</section>
-
-<!-- SECCIÓN: RECETAS DETALLADAS -->
-<section id="recetas-variedades" class="container my-5">
-    <div class="contenido-receta p-4 rounded-4">
-        <h2 class="text-center mb-4">Nuestras Recetas</h2>
-
-        <!-- Receta 1 -->
-        <article id="receta-clasico" class="preparacion card bg-dark bg-opacity-50 text-white border-warning mb-4 p-4">
-            <h3 class="text-warning">Receta: Mbejú Clásico</h3>
-            <p>Con el queso de campo clásico (semi-blando/tierno y sin agregados extra), tenés la combinación ideal para un mbejú bien tradicional, crocante por fuera y tierno por dentro.</p>
-            <h4 class="h5 text-warning mt-2">Consejos finales para que te salga impecable:</h4>
-            <ul class="mb-0">
-                <li><strong>No amases:</strong> Solo frotá con la punta de los dedos hasta lograr grumos sueltos. Si amasás, el almidón se compacta y queda duro.</li>
-                <li><strong>La prueba del puñado:</strong> Al apretar un poco de la mezcla en la mano tiene que mantener la forma, pero al tocarla con un dedo se debe desarmar fácilmente. Si se desgrana sola antes de apretarla, agregale una cucharada más de leche.</li>
-                <li><strong>Sartén bien caliente al empezar:</strong> Poné la sartén a calentar 2 minutos antes de tirar la mezcla; en cuanto cae, bajá el fuego a medio-bajo y presioná apenas los bordes con una cuchara para sellarlo.</li>
-            </ul>
-        </article>
-
-        <!-- Receta 2 -->
-        <article id="receta-queso" class="preparacion card bg-dark bg-opacity-50 text-white border-warning mb-4 p-4">
-            <h3 class="text-warning">Receta: Mbejú con Queso de Campo</h3>
-            <p>Al ser un queso semiduro con menor contenido de agua que el queso fresco, conviene hacer pequeños cambios en las proporciones para mantener la humedad ideal:</p>
-            <ul>
-                <li><strong>Cortado o rallado:</strong> En lugar de desgranarlo con la mano, cortalo en cubitos bien chicos (de unos 0,5 cm) o rallalo grueso para que se distribuya parejo y se funda sin apelmazar el almidón.</li>
-                <li><strong>Más líquido:</strong> Vas a necesitar un poco más de leche (alrededor de 180 a 200 ml por cada 500 g de almidón) porque el queso de campo absorbe más humedad durante la cocción.</li>
-                <li><strong>Control de sal:</strong> Como el queso de campo suele ser más sabroso y salado, probá la mezcla antes de agregar toda la cucharadita de sal (con media cucharadita suele alcanzar).</li>
-            </ul>
-            <h4 class="h5 text-warning mt-2">Proporciones ajustadas (rinde 4 a 5 unidades):</h4>
-            <ul>
-                <li><strong>Almidón de mandioca:</strong> 500 g</li>
-                <li><strong>Queso de campo:</strong> 300 g (rallado grueso o en cubos pequeños)</li>
-                <li><strong>Manteca o grasa de cerdo:</strong> 80 g</li>
-                <li><strong>Leche:</strong> 180 a 200 ml (incorporar de a poco hasta lograr el punto de "arena húmeda")</li>
-                <li><strong>Sal:</strong> 1/2 cucharadita</li>
-            </ul>
-            <p class="mb-0"><strong>Tip de cocción:</strong> Como el queso de campo tiende a dorarse rápido y formar costra, cociná el mbejú a fuego medio-bajo para darle tiempo al almidón de cocinarse por dentro antes de que se tueste demasiado por fuera.</p>
-        </article>
-
-        <!-- Receta 3 -->
-        <article id="receta-cocido" class="preparacion card bg-dark bg-opacity-50 text-white border-warning mb-4 p-4">
-            <h3 class="text-warning">Receta: Mbejú con Cocido</h3>
-            <h4 class="h5 text-warning mt-2">Ingredientes:</h4>
-            <ul>
-                <li><strong>Almidón de mandioca:</strong> 500 g.</li>
-                <li><strong>Queso:</strong> 300 g de queso Paraguay (o queso cremoso/fresco combinado con un poco de queso semiduro rallado).</li>
-                <li><strong>Materia grasa:</strong> 75 a 100 g de manteca o grasa de cerdo a temperatura ambiente.</li>
-                <li><strong>Leche:</strong> 150 ml aproximadamente (se agrega de a poco según la humedad del queso).</li>
-                <li><strong>Sal:</strong> 1 cucharadita.</li>
-            </ul>
-            <h4 class="h5 text-warning mt-2">Preparación del Mbejú:</h4>
-            <ol>
-                <li><strong>Arenado:</strong> Mezclá en un bol el almidón, la sal y la manteca (o grasa) desmenuzando con los dedos hasta obtener una textura arenosa.</li>
-                <li><strong>Integrar el queso y la leche:</strong> Sumá el queso desgranado y agregá la leche de a chorritos. Mezclá suavemente con las manos hasta que, al apretar un puñado, se forme un bollo que se desarme con facilidad.</li>
-                <li><strong>Cocción:</strong> Calentá una sartén a fuego medio (no hace falta enmantecarla). Volcá una porción de la mezcla cubriendo la base y presioná apenas los bordes con una cuchara o espátula para que no se desarme, dejando el centro suelto.</li>
-                <li><strong>Dorar:</strong> Cociná de 2 a 3 minutos hasta que los bordes se doren y se desprenda solo; dalo vuelta con cuidado y cociná 2 o 3 minutos más del otro lado.</li>
-            </ol>
-            <h4 class="h5 text-warning mt-2">Cómo preparar el Cocido:</h4>
-            <ul class="mb-0">
-                <li><strong>Cocido quemado tradicional:</strong> Colocá 5 cucharadas de yerba mate y 5 cucharadas de azúcar en un recipiente resistente al calor. Apoyá encima una brasa o carbón bien encendido para caramelizar el azúcar y ahumar la yerba. Volcá esa mezcla en 1 litro de agua hirviendo, dejá hervir 2 minutos, retirá el carbón y colá antes de servir.</li>
-                <li><strong>Cocido rápido en hornalla:</strong> Si no tenés brasas, caramelizá directamente el azúcar en una olla vacía a fuego bajo, agregá la yerba para tostarla unos segundos y volcá el agua hirviendo. Dejá reposar unos minutos, colá y servilo solo o con leche caliente.</li>
-            </ul>
-        </article>
-
-        <!-- Receta 4 -->
-        <article id="receta-espacial" class="preparacion card bg-dark bg-opacity-50 text-white border-warning mb-0 p-4">
-            <h3 class="text-warning">Receta: Edición Espacial 🪐</h3>
-            <p>La versión intergaláctica definitiva: doble capa de queso fundido creando cráteres dorados, un toque de orégano espacial y bordes extra crocantes capaces de resistir la reentrada atmosférica.</p>
-            <ul class="mb-0">
-                <li><strong>Preparación:</strong> Seguí la base del Mbejú Clásico, pero agregá una lluvia extra de queso rallado por encima justo antes de darlo vuelta para formar la corteza lunar.</li>
-                <li><strong>Misión secreta:</strong> Si ya te llenaste de energía galáctica, bajá hasta el botón de <strong>Ir a Contacto</strong> y probá atrapar las redes sociales antes de que escapen por el espacio.</li>
-            </ul>
-        </article>
-
-    </div>
-</section>
+    </section>
 
     <!-- FOOTER con Flexbox de Bootstrap -->
     <footer class="mi-footer d-flex flex-column flex-md-row justify-content-between align-items-center p-4 mt-5 bg-dark bg-opacity-75 border-top border-warning border-2 rounded">
@@ -320,12 +191,12 @@ Podés hacerlo en su versión clásica quemada o de forma rápida en olla:
         <p class="m-0">Desarrollado por Richard Medina</p>
     </footer>
 
-    <!-- Botón de contacto con clase btn de Bootstrap +  efecto rebelde -->
+    <!-- Botón de contacto -->
     <div class="text-center my-4">
         <a href="contactos.html" class="btn btn-outline-warning btn-lg rounded-pill">Ir a Contacto</a>
     </div>
 
-    <!-- 2. JS de Bootstrap (siempre al final del body) -->
+    <!-- JS de Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
