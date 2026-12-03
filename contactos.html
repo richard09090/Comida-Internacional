@@ -13,9 +13,11 @@
         <h1>¡Atrapa mis redes si podés! 🏃‍♂️💨</h1>
         <p class="subtitulo-guaraní">Intentá hacerles clic... si te dejan</p>
 
-        <p style="margin-top: 20px;">
+        <div style="margin-top: 20px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
             <a href="index.html">← Volver al Inicio (este sí se deja)</a>
-        </p>
+            <button type="button" class="btn-seguir" onclick="toggleModoInclusivo()">👁️ Modo Inclusivo</button>
+            <button type="button" class="btn-seguir" onclick="mostrarDatosCreador()">Datos del Creador</button>
+        </div>
     </div>
 
     <!-- Diálogo de felicitación al atrapar un ícono -->
@@ -42,6 +44,7 @@
         <img src="facebook.png" alt="Facebook" width="55">
     </a>
 
+    <script src="script.js"></script>
     <script>
         const fugitivos = document.querySelectorAll('.icono-fugitivo');
         const dialogo = document.getElementById('dialogo-captura');
@@ -55,13 +58,13 @@
         let juegoPausado = false;
 
         const iniciales = [
-            { left: 25, top: 55 },
-            { left: 48, top: 55 },
-            { left: 70, top: 55 }
+            { left: 25, top: 62 },
+            { left: 48, top: 62 },
+            { left: 70, top: 62 }
         ];
 
         fugitivos.forEach((icono, index) => {
-            const pos = iniciales[index] || { left: 40, top: 55 };
+            const pos = iniciales[index] || { left: 40, top: 62 };
             icono.style.left = (window.innerWidth * pos.left) / 100 + 'px';
             icono.style.top = (window.innerHeight * pos.top) / 100 + 'px';
         });
@@ -132,7 +135,7 @@
 
         fugitivos.forEach((icono) => {
             icono.addEventListener('click', (e) => {
-                e.preventDefault(); // Evita que se abra la pestaña de golpe antes de leer el diálogo
+                e.preventDefault();
                 iniciarCronometroSiHaceFalta();
 
                 const segundos = Number(((performance.now() - inicioTiempo) / 1000).toFixed(2));

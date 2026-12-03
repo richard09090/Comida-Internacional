@@ -517,3 +517,41 @@ a[href="index.html"]:hover {
     border-color: #ffcc00;
     color: #000000 !important;
 }
+body.modo-inclusivo,
+body.modo-inclusivo .card,
+body.modo-inclusivo .contenido-receta,
+body.modo-inclusivo .barra-lateral,
+body.modo-inclusivo .tarjeta-responsive,
+body.modo-inclusivo header,
+body.modo-inclusivo footer {
+    background-color: #000000 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border-color: #ffe600 !important;
+}
+
+body.modo-inclusivo p,
+body.modo-inclusivo li,
+body.modo-inclusivo span,
+body.modo-inclusivo a:not(.btn) {
+    color: #ffffff !important;
+}
+
+body.modo-inclusivo h1,
+body.modo-inclusivo h2,
+body.modo-inclusivo h3,
+body.modo-inclusivo h4 {
+    color: #ffe600 !important;
+}
+
+body.modo-inclusivo #video-fondo {
+    display: none !important;
+}
+body.modo-inclusivo.fondo-contacto,
+body.modo-inclusivo .contenedor-juego,
+body.modo-inclusivo .dialogo-captura {
+    background: #000000 !important;
+    animation: none !important;
+    color: #ffffff !important;
+    border-color: #ffe600 !important;
+}
