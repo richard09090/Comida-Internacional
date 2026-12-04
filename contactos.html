@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>¡Atrapa mis Redes! - Mbejú</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
@@ -15,8 +16,11 @@
 
         <div style="margin-top: 20px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
             <a href="index.html">← Volver al Inicio (este sí se deja)</a>
-            <button type="button" class="btn-seguir" onclick="toggleModoInclusivo()">👁️ Modo Inclusivo</button>
+            <button type="button" class="btn-seguir" onclick="toggleModoInclusivo()">👁️ Modo nocturno</button>
             <button type="button" class="btn-seguir" onclick="mostrarDatosCreador()">Datos del Creador</button>
+            <button type="button" id="btn-musica" class="btn-seguir" onclick="toggleMusica()">
+                <i class="fa-solid fa-music"></i> Música Paraguaya
+            </button>
         </div>
     </div>
 
@@ -113,7 +117,7 @@
             if (segundos < 2) {
                 return {
                     titulo: '¡REFLEJOS DE MBEJÚ GALÁCTICO! ⚡',
-                    texto: `¡Ni parpadeaste y ya cazaste ${nombreRed}! Tenés más reflejos que un gato en sartén caliente.`
+                    texto: `¡Ni parpadeaste y ya cazaste ${nombreRed}! Tenés más reflejos que un mbejú recién dado vuelta.`
                 };
             } else if (segundos < 6) {
                 return {
@@ -127,7 +131,7 @@
                 };
             } else {
                 return {
-                    titulo: '¡EPOPÉYA INTERGALÁCTICA CUMPLIDA! 🏆',
+                    titulo: '¡EPOPEYA INTERGALÁCTICA CUMPLIDA! 🏆',
                     texto: `Casi se recibe de fugitivo profesional ${nombreRed}, pero no te rendiste. ¡Respeto total!`
                 };
             }
@@ -154,7 +158,7 @@
         btnSeguir.addEventListener('click', () => {
             dialogo.style.display = 'none';
             juegoPausado = false;
-            inicioTiempo = performance.now(); 
+            inicioTiempo = performance.now();
         });
     </script>
 

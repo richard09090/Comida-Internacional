@@ -7,8 +7,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    color: #ffffff; 
-    background-color: #000; 
+    color: #ffffff;
+    background-color: #000;
     margin: 20px;
 }
 
@@ -19,22 +19,22 @@ body {
     bottom: 0;
     min-width: 100%;
     min-height: 100%;
-    z-index: -1; 
-    object-fit: cover; 
+    z-index: -1;
+    object-fit: cover;
 }
 
 /* --- ENCABEZADOS Y TEXTOS --- */
 h1 {
-    color: #ffd700; 
+    color: #ffd700;
     cursor: pointer;
-    transition: all 0.3s ease; 
+    transition: all 0.3s ease;
     font-size: 24px;
 }
 
 h1:hover {
-    color: #ffffff; 
-    opacity: 0.8;   
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); 
+    color: #ffffff;
+    opacity: 0.8;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
 }
 
 h2 {
@@ -47,8 +47,8 @@ ul, ol {
 }
 
 a {
-    color: #16a085;             
-    text-decoration: none;      
+    color: #16a085;
+    text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
@@ -100,7 +100,7 @@ header {
     flex-direction: column;
     gap: 20px;
     background-color: rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(6px); /* Efecto vidrio esmerilado */
+    backdrop-filter: blur(6px);
     padding: 25px;
     border-radius: 12px;
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -215,9 +215,8 @@ header {
         gap: 15px;
     }
 }
-/* --- ANIMACIONES Y EFECTOS GRACIOSOS (@keyframes) --- */
 
-/* 1. Animación de giro infinito tipo ventilador */
+/* --- ANIMACIONES Y EFECTOS (@keyframes) --- */
 @keyframes giro-infinito {
     0% {
         transform: rotate(0deg) scale(1.3);
@@ -227,7 +226,6 @@ header {
     }
 }
 
-/* 2. Animación de temblor / susto */
 @keyframes temblor-loco {
     0%, 100% { transform: translate(0, 0) rotate(0deg); }
     25% { transform: translate(-5px, 2px) rotate(-2deg); }
@@ -235,7 +233,6 @@ header {
     75% { transform: translate(-3px, -3px) rotate(-1deg); }
 }
 
-/* 3. Animación de rebote elástico */
 @keyframes salto-gracioso {
     0%, 100% { transform: translateY(0) scale(1); }
     40% { transform: translateY(-20px) scale(1.05, 0.95); }
@@ -243,7 +240,21 @@ header {
     80% { transform: translateY(-8px) scale(1); }
 }
 
-/* --- APLICANDO LOS EFECTOS --- */
+@keyframes distorsion-tarjeta {
+    0% { transform: perspective(700px) skewX(-2deg) skewY(1deg) translateY(-8px) scale(1.02); }
+    50% { transform: perspective(700px) skewX(2deg) skewY(-1deg) translateY(-8px) scale(1.03); }
+    100% { transform: perspective(700px) skewX(-1.5deg) skewY(0.8deg) translateY(-8px) scale(1.02); }
+}
+
+@keyframes pulso-musica {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255, 204, 0, 0.55); }
+    50% { box-shadow: 0 0 14px 3px rgba(255, 204, 0, 0.35); }
+}
+
+#btn-musica.musica-activa {
+    animation: pulso-musica 1.8s ease-in-out infinite;
+    background-color: rgba(255, 204, 0, 0.22);
+}
 
 /* Redes sociales girando sin parar mientras tengas el mouse encima */
 .redes-container a:hover i, .footer-redes a:hover i {
@@ -302,8 +313,8 @@ a[href="contactos.html"]:hover {
     color: #ffffff;
     box-shadow: 0 10px 20px rgba(255, 68, 68, 0.6);
 }
-/* --- EFECTOS GRACIOSOS EN CONTACTO --- */
 
+/* --- EFECTOS GRACIOSOS EN CONTACTO --- */
 .redes-contacto {
     display: flex;
     gap: 25px;
@@ -320,7 +331,6 @@ a[href="contactos.html"]:hover {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Cada red social hace una payasada distinta al pasarle el mouse */
 .redes-contacto a:nth-child(1):hover {
     transform: translateY(-18px) rotate(-15deg) scale(1.25);
 }
@@ -337,7 +347,6 @@ a[href="contactos.html"]:hover {
     box-shadow: 0 0 18px rgba(255, 204, 0, 0.85);
 }
 
-/* El "Volver al Inicio" se hace el difícil y se corre un toque */
 a[href="index.html"] {
     display: inline-block;
     padding: 8px 16px;
@@ -351,6 +360,7 @@ a[href="index.html"]:hover {
     color: #000000;
     text-decoration: none;
 }
+
 /* --- FONDO ANIMADO Y MINIJUEGO DE CONTACTO --- */
 .fondo-contacto {
     margin: 0;
@@ -393,6 +403,7 @@ a[href="index.html"]:hover {
     box-shadow: 0 0 20px rgba(255, 204, 0, 0.7);
     pointer-events: none;
 }
+
 /* --- DIÁLOGO DE FELICITACIÓN AL ATRAPAR --- */
 .dialogo-captura {
     position: fixed;
@@ -455,6 +466,7 @@ a[href="index.html"]:hover {
 .btn-seguir:hover {
     background-color: rgba(255, 255, 255, 0.12);
 }
+
 /* --- TARJETAS RESPONSIVAS (4 / 2x2 / 1) --- */
 .tarjeta-responsive {
     background-color: rgba(0, 0, 0, 0.65);
@@ -465,15 +477,18 @@ a[href="index.html"]:hover {
 }
 
 .tarjeta-responsive:hover {
-    transform: translateY(-8px);
+    animation: distorsion-tarjeta 0.9s ease-in-out infinite alternate;
     border-color: #ffcc00;
-    box-shadow: 0 0 20px rgba(255, 204, 0, 0.35);
+    box-shadow:
+        -5px 0 16px rgba(255, 110, 40, 0.4),
+        5px 0 16px rgba(155, 93, 229, 0.45),
+        0 10px 22px rgba(255, 204, 0, 0.35);
 }
 
 .img-tarjeta {
     overflow: hidden;
     border-radius: 12px;
-    border: 2px solid #9b5de5; /* Guiño al recuadro violeta del esquema */
+    border: 2px solid #9b5de5;
 }
 
 .img-tarjeta img {
@@ -517,6 +532,8 @@ a[href="index.html"]:hover {
     border-color: #ffcc00;
     color: #000000 !important;
 }
+
+/* --- MODO INCLUSIVO (ALTO CONTRASTE) --- */
 body.modo-inclusivo,
 body.modo-inclusivo .card,
 body.modo-inclusivo .contenido-receta,
@@ -547,6 +564,13 @@ body.modo-inclusivo h4 {
 body.modo-inclusivo #video-fondo {
     display: none !important;
 }
+
+body.modo-inclusivo .tarjeta-responsive:hover,
+body.modo-inclusivo #btn-musica.musica-activa {
+    animation: none !important;
+    transform: none !important;
+}
+
 body.modo-inclusivo.fondo-contacto,
 body.modo-inclusivo .contenedor-juego,
 body.modo-inclusivo .dialogo-captura {
