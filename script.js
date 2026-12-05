@@ -2,11 +2,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (localStorage.getItem("modoInclusivo") === "true") {
         document.body.classList.add("modo-inclusivo");
     }
-
-    const btnMusica = document.getElementById("btn-musica");
-    if (btnMusica && localStorage.getItem("musicaActiva") === "true") {
-        btnMusica.title = "Tocá para reanudar o pausar la música paraguaya";
-    }
 });
 
 function toggleModoInclusivo() {
@@ -23,7 +18,7 @@ function mostrarDatosCreador() {
     );
 }
 
-const audioParaguay = new Audio("musica-paraguay.mp3");
+const audioParaguay = new Audio("musica-paraguay.mp4");
 audioParaguay.loop = true;
 audioParaguay.volume = 0.35;
 
