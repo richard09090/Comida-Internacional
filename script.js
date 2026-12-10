@@ -18,7 +18,7 @@ function mostrarDatosCreador() {
     );
 }
 
-const audioParaguay = new Audio("amo_paraguay.mp3");
+const audioParaguay = new Audio("musica_paraguay.mp3");
 audioParaguay.loop = true;
 audioParaguay.volume = 0.35;
 
